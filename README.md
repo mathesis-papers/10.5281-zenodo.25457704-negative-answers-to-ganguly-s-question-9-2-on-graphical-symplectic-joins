@@ -5,13 +5,15 @@
 We answer both parts of Ganguly's Question 9.2 (Section 9, p. 39, arXiv:2611.01241v2) negatively by a triangle parity argument. Over every field of characteristic two with at least four elements, neither vertex 1-sums nor bridge joins preserve representability of graphical symplectic matroids. The same pair of simple graphs works for both operations. Their 1-sum also answers the forest-contraction question in Question 9.1 negatively.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25457705](https://doi.org/10.5281/zenodo.25457705)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25457704](https://doi.org/10.5281/zenodo.25457704)
 - License: CC-BY-4.0
 - Version: 2
 - Mathesis record: [ganguly-2026-graphical-symplectic-joins](https://mathesis-omega-research.apps.chrono-ai.fun/papers/ganguly-2026-graphical-symplectic-joins?version=2)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Negative answers to Ganguly's Question 9.2 on graphical symplectic joins. Mathesis, version 2. https://mathesis-omega-research.apps.chrono-ai.fun/papers/ganguly-2026-graphical-symplectic-joins?version=2
+Haobo Ma, Wenlin Zhang (2026). Negative answers to Ganguly's Question 9.2 on graphical symplectic joins. Mathesis, version 2. https://doi.org/10.5281/zenodo.25457705
 
 ## Statement progress
 
