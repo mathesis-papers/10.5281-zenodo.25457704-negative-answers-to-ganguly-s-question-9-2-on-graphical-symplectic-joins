@@ -1,0 +1,115 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:ganguly-2026-graphical-symplectic-joins:2:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "8966ca5362ce5b03a16fa74689bb21c4de43cfd0",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/8966ca5362ce5b03a16fa74689bb21c4de43cfd0/D5/S3/Combinatorics/Matroids/GangulyQuestionNineTwo.lean#L826"
+      },
+      "lineage": "collected:ganguly-2026-graphical-symplectic-joins:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "ganguly-2026-graphical-symplectic-joins",
+      "scope": "in_scope",
+      "statement": "For every field $F$ of characteristic two with at least four elements, $\\mathcal S(G)$ and $\\mathcal S(H)$ are representable over $F$, but $\\mathcal S(T)$ and $\\mathcal S(B)$ are not.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Negative answers to Ganguly's Question 9.2 on graphical symplectic joins",
+      "toolchain": null,
+      "version": 2,
+      "work": "ganguly-2026-graphical-symplectic-joins"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:ganguly-2026-graphical-symplectic-joins:2:s2",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "8966ca5362ce5b03a16fa74689bb21c4de43cfd0",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/8966ca5362ce5b03a16fa74689bb21c4de43cfd0/D5/S3/Combinatorics/Matroids/GangulyQuestionNineTwo.lean#L826"
+      },
+      "lineage": "collected:ganguly-2026-graphical-symplectic-joins:s2",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "ganguly-2026-graphical-symplectic-joins",
+      "scope": "in_scope",
+      "statement": "Over every field $F$ of characteristic two with $|F|\\ge4$, the simple graphs $C,D$ have representable graphical symplectic matroids and neither $U$ nor $V$ does.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Negative answers to Ganguly's Question 9.2 on graphical symplectic joins",
+      "toolchain": null,
+      "version": 2,
+      "work": "ganguly-2026-graphical-symplectic-joins"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:ganguly-2026-graphical-symplectic-joins:2:s3",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "8966ca5362ce5b03a16fa74689bb21c4de43cfd0",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/8966ca5362ce5b03a16fa74689bb21c4de43cfd0/D5/S3/Combinatorics/Matroids/GangulyQuestionNineTwo.lean#L826"
+      },
+      "lineage": "collected:ganguly-2026-graphical-symplectic-joins:s3",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "ganguly-2026-graphical-symplectic-joins",
+      "scope": "in_scope",
+      "statement": "For every characteristic-two field with at least eight elements, $U$ gives a negative answer to the second part of Question~9.1 \\cite[p.~39]{ganguly}. Its matroid is nonrepresentable, yet no forest contraction contains a rigidly linked pair of cycles.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Negative answers to Ganguly's Question 9.2 on graphical symplectic joins",
+      "toolchain": null,
+      "version": 2,
+      "work": "ganguly-2026-graphical-symplectic-joins"
+    }
+  ]
+}

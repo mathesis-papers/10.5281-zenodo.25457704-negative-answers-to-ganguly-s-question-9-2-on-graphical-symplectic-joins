@@ -1,0 +1,23 @@
+{
+  "id": "ganguly-2026-graphical-symplectic-joins",
+  "revision": 2,
+  "problem_ids": [
+    "ganguly-2026-graphical-symplectic-joins"
+  ],
+  "topic": "Ganguly's Question 9.2 on representability under vertex 1-sums and bridge joins",
+  "title": "Negative answers to Ganguly's Question 9.2 on graphical symplectic joins",
+  "creators": [
+    {
+      "name": "Haobo Ma",
+      "affiliation": "ChronoAI Pte Ltd, Singapore"
+    },
+    {
+      "name": "Wenlin Zhang",
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"
+    }
+  ],
+  "abstract": "We answer both parts of Ganguly's Question 9.2 (Section 9, p. 39, arXiv:2611.01241v2) negatively by a triangle parity argument. Over every field of characteristic two with at least four elements, neither vertex 1-sums nor bridge joins preserve representability of graphical symplectic matroids. The same pair of simple graphs works for both operations. Their 1-sum also answers the forest-contraction question in Question 9.1 negatively.",
+  "summary": "The chain of three triangles and a fourth triangle give simple counterexamples to both join laws. Their vertex 1-sum has no rigidly linked pair after any forest contraction.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/8966ca5362ce5b03a16fa74689bb21c4de43cfd0/D5/S3/Combinatorics/Matroids/GangulyQuestionNineTwo.lean#L826"
+}

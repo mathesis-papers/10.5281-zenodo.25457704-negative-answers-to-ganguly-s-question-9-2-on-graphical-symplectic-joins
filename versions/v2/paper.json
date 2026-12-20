@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 64815,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "fabd262754f43324c369d491000786e20e377f2c7dc8b535fbb2f801f1b85604",
+      "sha256": "fabd262754f43324c369d491000786e20e377f2c7dc8b535fbb2f801f1b85604"
+    },
+    "source": {
+      "bytes": 9859,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "3668d360d144063c49d592833d8da129ccf6056cf652fec7c8bc01a279e0643b",
+      "sha256": "3668d360d144063c49d592833d8da129ccf6056cf652fec7c8bc01a279e0643b"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We answer both parts of Ganguly's Question 9.2 (Section 9, p. 39, arXiv:2611.01241v2) negatively by a triangle parity argument. Over every field of characteristic two with at least four elements, neither vertex 1-sums nor bridge joins preserve representability of graphical symplectic matroids. The same pair of simple graphs works for both operations. Their 1-sum also answers the forest-contraction question in Question 9.1 negatively.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 2,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "8966ca5362ce5b03a16fa74689bb21c4de43cfd0",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/8966ca5362ce5b03a16fa74689bb21c4de43cfd0/D5/S3/Combinatorics/Matroids/GangulyQuestionNineTwo.lean#L826"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 64815,
+      "sha256": "fabd262754f43324c369d491000786e20e377f2c7dc8b535fbb2f801f1b85604",
+      "url": "/api/v1/collected-papers/ganguly-2026-graphical-symplectic-joins/files/pdf?version=2"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-20T17:10:36.810275687Z",
+    "record": "ganguly-2026-graphical-symplectic-joins",
+    "repository_name": "10.5281-zenodo.25457704-negative-answers-to-ganguly-s-question-9-2-on-graphical-symplectic-joins",
+    "source": {
+      "bytes": 9859,
+      "sha256": "3668d360d144063c49d592833d8da129ccf6056cf652fec7c8bc01a279e0643b",
+      "url": "/api/v1/collected-papers/ganguly-2026-graphical-symplectic-joins/files/source?version=2"
+    },
+    "title": "Negative answers to Ganguly's Question 9.2 on graphical symplectic joins",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-20T17:10:36.810275687Z",
+        "revision": "2",
+        "version": 2,
+        "version_label": null
+      }
+    ],
+    "work": "ganguly-2026-graphical-symplectic-joins"
+  }
+}
